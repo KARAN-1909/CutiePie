@@ -1,5 +1,7 @@
 "use client"
 
+export const dynamic = "force-dynamic";
+
 import LyricsScreen from "@/components/LyricsScreen"
 import Music from "@/components/Music"
 import { motion, AnimatePresence } from "framer-motion"
